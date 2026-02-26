@@ -28,7 +28,7 @@ class BowlingScoresheet {
                         val frameScore = getScoresOfNextFrames(nextTwoRolls) + 10
                         frameScores.add(frameScore)
                     } catch (e: IndexOutOfBoundsException) {
-                        // there are not two frames following the strike, cannot calculate score yet
+                        // there are not two rolls following the strike, cannot calculate score yet
                         frameScores.add(null)
                     }
 
@@ -54,7 +54,7 @@ class BowlingScoresheet {
                         val frameScore = getScoresOfNextFrames(nextRoll) + 10
                         frameScores.add(frameScore)
                     } catch (e: IndexOutOfBoundsException) {
-                        // there is not a following frame, cannot calculate score yet
+                        // there is not a following roll, cannot calculate score yet
                         frameScores.add(null)
                     }
 
